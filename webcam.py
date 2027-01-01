@@ -75,7 +75,7 @@ sharp_note_name = {
 
 tip = [8, 12, 16, 20]
 current_note = ""
-margin = 0.02
+margin = 0.01
 
 def tune(sounds, names, ind, lab):
     sounds[lab][ind].play()
